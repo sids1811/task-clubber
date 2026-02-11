@@ -1,0 +1,9 @@
+{
+  "name": "Task Clubber",
+  "short_name": "Tasks",
+  "display": "standalone",
+  "start_url": ".",
+  "background_color": "#ffffff",
+  "theme_color": "#111111",
+  "icons": []
+}
